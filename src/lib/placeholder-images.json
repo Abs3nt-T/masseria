@@ -87,6 +87,22 @@
       "width": 600,
       "height": 400,
       "imageHint": "indoor garden"
+    },
+    {
+      "id": "slider-exterior",
+      "description": "Exterior of the Masseria.",
+      "imageUrl": "https://images.unsplash.com/photo-1570129477492-45c003edd2be?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxydXN0aWMlMjB2aWxsYXxlbnwwfHx8fDE3NjQ2MjM3OTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "width": 1920,
+      "height": 1080,
+      "imageHint": "rustic villa"
+    },
+    {
+      "id": "slider-interior",
+      "description": "Luxurious suite inside the Masseria.",
+      "imageUrl": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxob3RlbCUyMHJvb218ZW58MHx8fHwxNzY0NTU4NjE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "width": 1920,
+      "height": 1080,
+      "imageHint": "hotel room"
     }
   ]
 }
