@@ -63,6 +63,30 @@
       "width": 600,
       "height": 700,
       "imageHint": "wedding ceremony"
+    },
+    {
+      "id": "service-1",
+      "description": "A delicious plate of pugliese food.",
+      "imageUrl": "https://images.unsplash.com/photo-1598023696416-0193a0bcd302?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxpdGFsaWFuJTIwZm9vZHxlbnwwfHx8fDE3NjQ1MjAzMDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "width": 600,
+      "height": 400,
+      "imageHint": "italian food"
+    },
+    {
+      "id": "service-2",
+      "description": "A luxurious and romantic bridal suite.",
+      "imageUrl": "https://images.unsplash.com/photo-1559414059-34fe0a59e57a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxob3RlbCUyMHN1aXRlfGVufDB8fHx8MTc2NDQ4ODkxNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "width": 600,
+      "height": 400,
+      "imageHint": "hotel suite"
+    },
+    {
+      "id": "service-3",
+      "description": "A beautiful winter garden for a ceremony.",
+      "imageUrl": "https://images.unsplash.com/photo-1628246498566-c846ce32a5b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxpbmRvb3IlMjBnYXJkZW58ZW58MHx8fHwxNzY0NTU3NTY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "width": 600,
+      "height": 400,
+      "imageHint": "indoor garden"
     }
   ]
 }
