@@ -1,3 +1,68 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Hero background image of a beautiful masseria.",
+      "imageUrl": "https://images.unsplash.com/photo-1521543387600-c745f8e83d77?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3ZWRkaW5nJTIwdmVudWV8ZW58MHx8fHwxNzY0NTkyNzkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "width": 1920,
+      "height": 1080,
+      "imageHint": "wedding venue"
+    },
+    {
+      "id": "story-img",
+      "description": "Vertical image of an ancient olive tree.",
+      "imageUrl": "https://images.unsplash.com/photo-1591122523233-22037c1dec9f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxvbGl2ZSUyMHRyZWV8ZW58MHx8fHwxNzY0NjA2NzU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "width": 600,
+      "height": 800,
+      "imageHint": "olive tree"
+    },
+    {
+      "id": "gallery-1",
+      "description": "Gallery image of a happy wedding couple.",
+      "imageUrl": "https://images.unsplash.com/photo-1563808599481-34a342e44508?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3ZWRkaW5nJTIwY291cGxlfGVufDB8fHx8MTc2NDUzMDk1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "width": 600,
+      "height": 400,
+      "imageHint": "wedding couple"
+    },
+    {
+      "id": "gallery-2",
+      "description": "Gallery image showing fine wedding details.",
+      "imageUrl": "https://images.unsplash.com/photo-1520245787685-fb1e6732fb76?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3ZWRkaW5nJTIwZGV0YWlsc3xlbnwwfHx8fDE3NjQ1ODY2MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "width": 600,
+      "height": 900,
+      "imageHint": "wedding details"
+    },
+    {
+      "id": "gallery-3",
+      "description": "Gallery image of an outdoor wedding reception.",
+      "imageUrl": "https://images.unsplash.com/photo-1714972383570-44ddc9738355?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3ZWRkaW5nJTIwcmVjZXB0aW9ufGVufDB8fHx8MTc2NDU3NjMxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "width": 600,
+      "height": 500,
+      "imageHint": "wedding reception"
+    },
+    {
+      "id": "gallery-4",
+      "description": "Gallery image of an elegant wedding cake.",
+      "imageUrl": "https://images.unsplash.com/photo-1604702433171-33756f3f3825?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3ZWRkaW5nJTIwY2FrZXxlbnwwfHx8fDE3NjQ1OTI3OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "width": 600,
+      "height": 800,
+      "imageHint": "wedding cake"
+    },
+    {
+      "id": "gallery-5",
+      "description": "Gallery image of a bride and groom.",
+      "imageUrl": "https://images.unsplash.com/photo-1595970730815-eccc1f4936d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YnJpZGUlMjBncm9vbXxlbnwwfHx8fDE3NjQ2MDY3NTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "width": 600,
+      "height": 450,
+      "imageHint": "bride groom"
+    },
+    {
+      "id": "gallery-6",
+      "description": "Gallery image of a beautiful wedding ceremony.",
+      "imageUrl": "https://images.unsplash.com/photo-1523369579000-4ec0fe04db44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3ZWRkaW5nJTIwY2VyZW1vbnl8ZW58MHx8fHwxNzY0NTU4NjE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "width": 600,
+      "height": 700,
+      "imageHint": "wedding ceremony"
+    }
+  ]
 }

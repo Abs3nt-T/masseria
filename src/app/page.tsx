@@ -1,3 +1,21 @@
+import { Header } from "@/components/landing/header";
+import { Hero } from "@/components/landing/hero";
+import { Story } from "@/components/landing/story";
+import { Gallery } from "@/components/landing/gallery";
+import { Services } from "@/components/landing/services";
+import { Footer } from "@/components/landing/footer";
+
 export default function Home() {
-  return <></>;
+  return (
+    <div className="flex min-h-screen flex-col bg-background">
+      <Header />
+      <main className="flex-1">
+        <Hero />
+        <Story />
+        <Gallery />
+        <Services />
+      </main>
+      <Footer />
+    </div>
+  );
 }
