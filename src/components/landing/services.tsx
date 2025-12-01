@@ -5,17 +5,17 @@ const services = [
   {
     icon: <UtensilsCrossed className="h-10 w-10 text-primary" />,
     title: 'Cucina Tipica',
-    description: 'Savor authentic Puglian cuisine, crafted from local ingredients with a modern twist.',
+    description: 'Assapora l\'autentica cucina pugliese, realizzata con ingredienti locali con un tocco moderno.',
   },
   {
     icon: <BedDouble className="h-10 w-10 text-primary" />,
     title: 'Suite Sposi',
-    description: 'A luxurious and romantic suite for the newlyweds, offering comfort and privacy.',
+    description: 'Una suite lussuosa e romantica per gli sposi, che offre comfort e privacy.',
   },
   {
     icon: <Flower2 className="h-10 w-10 text-primary" />,
     title: 'Giardino d\'Inverno',
-    description: 'Our stunning winter garden provides a magical setting for your ceremony, year-round.',
+    description: 'Il nostro splendido giardino d\'inverno offre una cornice magica per la tua cerimonia, tutto l\'anno.',
   },
 ];
 
@@ -24,10 +24,10 @@ export function Services() {
     <section className="py-16 md:py-24 lg:py-32 bg-background">
       <div className="container mx-auto text-center">
         <h2 className="font-headline text-4xl font-bold md:text-5xl">
-          Bespoke Services
+          Servizi su Misura
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
-          We tailor every detail to create a truly personal and unforgettable experience for you and your guests.
+          Curiamo ogni dettaglio per creare un\'esperienza davvero personale e indimenticabile per te e i tuoi ospiti.
         </p>
         <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-3">
           {services.map((service) => (

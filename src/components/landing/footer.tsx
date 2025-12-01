@@ -11,7 +11,7 @@ export function Footer() {
                 <span className="font-bold font-headline text-lg">Masseria</span>
             </div>
             <p className="text-sm text-muted-foreground">
-            Contrada Fantiano, 72024 Oria, Puglia, Italy
+            Contrada Fantiano, 72024 Oria, Puglia, Italia
             </p>
         </div>
         <div className="flex space-x-6">
@@ -28,7 +28,7 @@ export function Footer() {
       </div>
       <div className="border-t border-border">
           <div className="container mx-auto py-4 text-center text-sm text-muted-foreground">
-            © {new Date().getFullYear()} Masseria-Demo. All rights reserved.
+            © {new Date().getFullYear()} Masseria-Demo. Tutti i diritti riservati.
           </div>
       </div>
     </footer>

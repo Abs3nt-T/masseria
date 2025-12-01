@@ -15,7 +15,7 @@ export function Header() {
           </Link>
         </div>
         <div className="flex flex-1 items-center justify-end space-x-2">
-          <Button>Request Quote</Button>
+          <Button>Richiedi un Preventivo</Button>
         </div>
       </div>
     </header>

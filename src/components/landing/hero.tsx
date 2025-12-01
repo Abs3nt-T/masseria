@@ -20,13 +20,13 @@ export function Hero() {
       <div className="absolute inset-0 bg-black/50" />
       <div className="relative z-10 flex h-full flex-col items-center justify-center text-center text-primary-foreground">
         <h1 className="font-headline text-5xl font-bold md:text-7xl lg:text-8xl">
-          Timeless Beauty
+          Bellezza Senza Tempo
         </h1>
         <p className="mt-4 max-w-2xl text-lg text-primary-foreground/90 md:text-xl">
-          Celebrate your love story surrounded by ancient olive groves and timeless Puglian charm.
+          Celebrate la vostra storia d'amore circondati da ulivi secolari e dal fascino senza tempo della Puglia.
         </p>
         <Button size="lg" className="mt-8">
-          Request Quote
+          Richiedi un Preventivo
         </Button>
       </div>
     </section>
